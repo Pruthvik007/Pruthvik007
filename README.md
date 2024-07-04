@@ -6,6 +6,7 @@ I'm a passionate Full Stack Developer who loves diving into the world of technol
 - 💻 I specialize in Java Spring Boot and React Applications.
 - 📊 I'm experienced in working with MySQL and MongoDB databases.
 - 🚀 I thrive on exploring and adopting new technologies.
+- 🔍 I also do problem solving and have a [Leetcode Profile](https://leetcode.com/u/saipruthvik460/).
 - 🎵 When I'm not coding, you can find me enjoying music 🎶.
 - 🎥 I'm also a movie enthusiast, and I enjoy watching a wide range of films.
 - 🎮 In my free time, I'm a gamer, and I love playing video games.
